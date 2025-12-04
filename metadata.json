@@ -1,0 +1,5 @@
+{
+  "name": "Selenium Locator Generator",
+  "description": "An intelligent tool that uses Gemini to generate robust Selenium locators and code snippets from raw HTML for test automation engineers.",
+  "requestFramePermissions": []
+}
